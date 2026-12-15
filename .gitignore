@@ -1,1 +1,4 @@
+ feature/dinnerparty
+*.txt
+.idea/ dev
 .venv/
